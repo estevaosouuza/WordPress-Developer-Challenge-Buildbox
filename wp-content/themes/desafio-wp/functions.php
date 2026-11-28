@@ -18,7 +18,7 @@ function generic_setup()
 
 
 /*CUSTOM POST PARA VIDEOS*/
-function lc_custom_vídeos()
+function lc_custom_videos()
 {
 
     $labels = array(
@@ -72,7 +72,7 @@ function lc_custom_vídeos()
     ]);
     register_taxonomy_for_object_type('video_type', 'videos');
 }
-add_action('init', 'lc_custom_vídeos');
+add_action('init', 'lc_custom_videos');
 
 
 // /*CONFIGURAÇÃO ACF*/
